@@ -1,8 +1,8 @@
-Cet outil est activable en cliquant sur le bouton représenté par une équerre dans la barre d'outils (verticale) de droite.
+### Cet outil est activable en cliquant sur le bouton représenté par une équerre dans la barre d'outils (verticale) de droite.
 
 ![Outil de mesure](http://kartenn.region-bretagne.fr/img/mv/mesures.png)
 
-### Il est possible de mesurer des longueurs et des aires en fonction d'un tracé effectué sur la carte.
+**Il est possible de mesurer des longueurs et des aires en fonction d'un tracé effectué sur la carte.**
 
 * Pour tracer une ligne, cliquer sur le bouton représentant une ligne,
 * pour tracer une aire, cliquer sur le bouton représentant un polygone.
