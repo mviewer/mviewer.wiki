@@ -1,4 +1,5 @@
 **La recherche d'une localité ou d'une donnée est possible via la barre de recherche située en haut à droite de l'application.**
+_Exemple de résultats avec la saisie du mot **"horizo"**_
 
 ![Recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_resultats.png)
 
