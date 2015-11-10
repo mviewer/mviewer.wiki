@@ -1,1 +1,1 @@
-![icon](http://rec-kartensig.cr-bretagne.fr/mviewer/favicon.png) **MVIEWER**
+![icon](http://kartenn.region-bretagne.fr/mviewer/favicon.png)                   **MVIEWER**
