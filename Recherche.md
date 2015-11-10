@@ -21,6 +21,6 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 
 **Les paramètres de recherche** sont configurables en cliquant sur le bouton situé à gauche de la barre de recherche.
 Les options suivantes sont configurables:
-* Recherche dans l'emprise de la carte, c'est à dire que le cadrage de la carte constitue également un critère de saisie. Ainsi en activant cette option et en zoomant sur la ville de Rennes, une recherche avec le mot zola retournera un seul résultat (le lycée Zola de Lorient ne sera pas proposé par le moteur de recherche car non compris dans l'emprise de la carte),
-* rechercher des localités (adresses),
-* rechercher des données (la sélection des données interrogées se fait via le panneau **thématiques** en cochant les couches de données souhaitées).
+* Recherche dans l'emprise de la carte, c'est à dire que le cadrage de la carte constitue également un critère de saisie. Ainsi en activant cette option et en zoomant sur la ville de Rennes, une recherche avec le mot zola retournera un seul résultat (le lycée Zola de Lorient ne sera pas proposé par le moteur de recherche car non compris dans l'**emprise de la carte**),
+* rechercher des **adresses** (Localités),
+* rechercher des **entités**. La sélection des données interrogées se fait via le panneau **thématiques** en cochant les couches de données souhaitées.
