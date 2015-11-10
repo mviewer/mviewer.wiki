@@ -1,1 +1,1 @@
-![geobretagne](http://cms.geobretagne.fr/sites/all/themes/geobretagne/logo.png) **mviewer**
+![icon](http://rec-kartensig.cr-bretagne.fr/mviewer/favicon.png) **MVIEWER**
