@@ -5,7 +5,7 @@
 ## Novembre 2015 - nouvelle version du visualiseur.
 
 ### Cette version apporte de nouvelles fonctionnalités : 
- * Affichage/masquage de toutes les couches d'un thème en un clic,
+ * [Affichage/masquage](Données-affichées) de toutes les couches d'un thème en un clic,
  * les couches non visibles à l'échelle courante sont grisées,
  * paramétrage du titre de l'application, du logo, du lien vers le fichier d'aide..., 
  * Paramétrage des [options de recherche](Recherche) dans l'application.
