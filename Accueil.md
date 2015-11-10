@@ -14,7 +14,7 @@
 ### Les autres évolutions optionnelles sont les suivantes :
  * [Outils de mesure](Outil-de-mesure),
  * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage (localisation),
- * possibilité d'afficher les interrogations de couches dans le panneau de gauche plutôt que dans une popup,
+ * possibilité d'afficher [les interrogations de carte](Interrogation-de-carte) dans le panneau de gauche plutôt que dans une popup,
  * interrogation d'un index ElasticSearch permettant une [recherche à la "Google"](Recherche) sur les couches de données",
  * affichage de la légende et des attributions,
  * export de la carte et de la légende au format image/png.
