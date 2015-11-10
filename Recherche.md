@@ -6,7 +6,7 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 
 **Les réponses sont organisées en deux blocs:**
 * Un premier bloc intitulé **Entités** chapeaute les résultats correspondant aux données affichées et trouvées dans la carte et répondant au critère de recherche,
-* un deuxième bloc intitulé **Localités** regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée.
+* un deuxième bloc intitulé **Localités** regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée. Le service est paramétré avec un des fournisseurs suivants: l'[API du Géoportail - Openls 1.2](http://professionnels.ign.fr/api-sig) ou l' [API de la Base Adresse Nationale](http://adresse.data.gouv.fr/api/).
 
 **Sélection d'une des réponses du moteur de recherche.**
 
