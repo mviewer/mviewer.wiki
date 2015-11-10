@@ -12,6 +12,17 @@ Ou bien encore dans une popup sur la carte.
 
 Les résultats se présentent sous la forme suivante:
 
-![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info2.png)
+En haut de la fiche d'informations, on retrouve les noms des données - sous forme d'onglet - pour lesquelles on a obtenu une ou plusieurs réponses (ex ici nous avons des réponses pour les lycées et les pays)
+
+![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)![Popup d'information]
+
+***
+Lorsqu'il y a plusieurs réponses pour un même jeu de données - ex lycées, les réponses sont paginées (carroussel).
+Il est possible de passer de faire défiler les réponses en cliquant sur les flèches gauches et droites de la fiche d'information.
+
 ![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info3.png)
+
+***
+Pour afficher les réponses d'un autre onglet, il suffit de cliquer sur cet onglet ex pays.
+
 ![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info4.png)
