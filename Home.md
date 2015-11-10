@@ -13,7 +13,7 @@
 
 ### Les autres évolutions optionnelles sont les suivantes :
  * [Outils de mesure](Outil-de-mesure),
- * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage (localisation),
+ * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage ([localisation](Recherche)),
  * possibilité d'afficher [les interrogations de carte](Interrogation-de-carte) dans le panneau de gauche plutôt que dans une popup,
  * interrogation d'un index [Elasticsearch](https://www.elastic.co/products/elasticsearch) permettant une [recherche plein texte](Recherche) sur les couches de données,
  * affichage de la [légende](Légende) dans un panneau dédié,
