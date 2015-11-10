@@ -8,7 +8,7 @@
  * [Affichage/masquage](Données-affichées) de toutes les couches d'un thème en un clic,
  * les [couches non visibles](Visibilité-des-données) à l'échelle courante sont grisées,
  * paramétrage du titre de l'application, du logo, du lien vers le fichier d'aide..., 
- * Paramétrage des [options de recherche](Recherche) dans l'application.
+ * paramétrage des [options de recherche](Recherche) dans l'application.
  
 
 ### Les autres évolutions optionnelles sont les suivantes :
@@ -16,5 +16,5 @@
  * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage (localisation),
  * possibilité d'afficher [les interrogations de carte](Interrogation-de-carte) dans le panneau de gauche plutôt que dans une popup,
  * interrogation d'un index [Elasticsearch](https://www.elastic.co/products/elasticsearch) permettant une [recherche plein texte](Recherche) sur les couches de données",
- * affichage de la légende et des attributions,
+ * affichage de la légende et des attributions dans un panneau dédié,
  * export de la carte et de la légende au format image/png.
