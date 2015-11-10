@@ -10,7 +10,7 @@ Ou bien encore dans une popup sur la carte.
 
 ***
 
-Les résultats se présentent sous la forme suivante:
+**Les résultats se présentent sous la forme suivante.**
 
 En haut de la fiche d'informations, on retrouve les noms des données - sous forme d'onglet - pour lesquelles on a obtenu une ou plusieurs réponses (ex ici nous avons des réponses pour les lycées et les pays)
 
