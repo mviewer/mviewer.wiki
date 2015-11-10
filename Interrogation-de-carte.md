@@ -1,6 +1,6 @@
 Il est possible d'interroger la carte en cliquant en un point sur cette carte.
 
-Si des données affichées se situe à l'emplacement du clic effectué, les résultats de l'interrogation apparaissent dans une fenêtre dédiée qui peut être située de façon statique dans le panneau de gauche - onglet Informations
+Si des données affichées se situe à l'emplacement du clic effectué (punaise), les résultats de l'interrogation apparaissent dans une fenêtre dédiée qui peut être située de façon statique dans le panneau de gauche - onglet Informations
 
 ![Panneau d'information](http://kartenn.region-bretagne.fr/img/mv/infopanel.png)
 
