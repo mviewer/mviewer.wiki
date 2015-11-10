@@ -6,7 +6,7 @@
 
 ### Cette version apporte de nouvelles fonctionnalités : 
  * [Affichage/masquage](Données-affichées) de toutes les couches d'un thème en un clic,
- * les couches non visibles à l'échelle courante sont grisées,
+ * les [couches non visibles](Visibilité-des-données) à l'échelle courante sont grisées,
  * paramétrage du titre de l'application, du logo, du lien vers le fichier d'aide..., 
  * Paramétrage des [options de recherche](Recherche) dans l'application.
  
