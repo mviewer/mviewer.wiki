@@ -12,7 +12,6 @@ Ou bien encore dans une popup sur la carte.
 
 Les résultats se présentent sous la forme suivante:
 
-![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)
-![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info2.png)
+![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info2.png)
 ![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info3.png)
 ![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info4.png)
