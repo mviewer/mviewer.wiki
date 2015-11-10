@@ -11,4 +11,4 @@ La légende des données affichée est disponible selon deux modes
 
 ![Légende](http://kartenn.region-bretagne.fr/img/mv/legende.png)
 
-A noter: ce panneau légende est déplaçable (drag & drop) via sa barre de titre.
+A noter: ce panneau légende est déplaçable (drag & drop) via sa barre de titre et exportable (dans certaines configurations) au format image/png via le bouton présent dans la barre du panneau légende.
