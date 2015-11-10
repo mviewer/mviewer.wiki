@@ -19,3 +19,5 @@ Cliquer sur le carré à blanc situé à droite du titre de la thématique.
 **Afficher/masquer individuellement une donnée d'une thématique**
 
 Cliquer sur la légende de la donnée ex Lycée. Lorsque la donnée est affichée sur la carte, la case à gauche de la légende est cochée.
+
+![Afficher/masquer individuellement une donnée d'une thématique](http://kartenn.region-bretagne.fr/img/mv/showhide.png)
