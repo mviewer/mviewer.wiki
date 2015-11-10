@@ -8,13 +8,13 @@
  * Affichage/masquage de toutes les couches d'un thème en un clic,
  * les couches non visibles à l'échelle courante sont grisées,
  * paramétrage du titre de l'application, du logo, du lien vers le fichier d'aide..., 
- * Paramétrage des options de recherche dans l'application.
+ * Paramétrage des [options de recherche](Recherche) dans l'application.
  
 
 ### Les autres évolutions optionnelles sont les suivantes :
  * [Outils de mesure](Outil-de-mesure),
  * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage (localisation),
  * possibilité d'afficher les interrogations de couches dans le panneau de gauche plutôt que dans une popup,
- * interrogation d'un index ElasticSearch permettant une [Recherche à la "Google"](Recherche) sur les couches de données",
+ * interrogation d'un index ElasticSearch permettant une [recherche à la "Google"](Recherche) sur les couches de données",
  * affichage de la légende et des attributions,
  * export de la carte et de la légende au format image/png.
