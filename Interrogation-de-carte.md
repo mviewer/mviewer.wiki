@@ -14,7 +14,7 @@ Les résultats se présentent sous la forme suivante:
 
 En haut de la fiche d'informations, on retrouve les noms des données - sous forme d'onglet - pour lesquelles on a obtenu une ou plusieurs réponses (ex ici nous avons des réponses pour les lycées et les pays)
 
-![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)![Popup d'information]
+![Popup d'information](http://kartenn.region-bretagne.fr/img/mv/info1.png)
 
 ***
 Lorsqu'il y a plusieurs réponses pour un même jeu de données - ex lycées, les réponses sont paginées (carroussel).
