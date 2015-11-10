@@ -5,8 +5,8 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 ![Recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_resultats.png)
 
 Les réponses sont organisées en deux blocs:
- * Un premier bloc intitulé Entités chapeaute les résultats correspondant aux données trouvées dans la carte et répondant au critère de recherche,
-* un deuxième bloc intitulé localités regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée.
+*Un premier bloc intitulé Entités chapeaute les résultats correspondant aux données trouvées dans la carte et répondant au critère de recherche,
+*un deuxième bloc intitulé localités regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée.
 
 **Il est possible de mesurer des longueurs et des aires en fonction d'un tracé effectué sur la carte.**
 
