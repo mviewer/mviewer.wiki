@@ -13,7 +13,9 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 * Un clic sur une entité permet de centrer la carte sur la donnée et d'afficher la fiche d'information détaillée correspondante,
 * un clic sur une localité permet de zoomer à l'adresse correspondante.
 
-**Paramètres de recherche**
+***
+
+### Paramètres de recherche
 
 ![Paramètres de recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_parametres.png)
 
