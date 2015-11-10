@@ -1,4 +1,4 @@
-**La recherche d'une localité ou d'une donnée est possible via la barre de recherche située en haut à droite de l'application **
+**La recherche d'une localité ou d'une donnée est possible via la barre de recherche située en haut à droite de l'application. **
 
 ![Recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_resultats.png)
 
