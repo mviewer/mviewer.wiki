@@ -2,4 +2,8 @@ Certaine données ne sont pas visibles à toutes les échelles. Souvent parce qu
 
 ![Couche non visible](http://kartenn.region-bretagne.fr/img/mv/layervisibility.png)
 
+***
+
 Pour voir la donnée, il faut zoomer plus fort
+
+![Couche non visible](http://kartenn.region-bretagne.fr/img/mv/layervisibility1.png)
