@@ -5,7 +5,7 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 ![Recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_resultats.png)
 
 **Les réponses sont organisées en deux blocs:**
-* Un premier bloc intitulé **Entités** chapeaute les résultats correspondant aux données trouvées dans la carte et répondant au critère de recherche,
+* Un premier bloc intitulé **Entités** chapeaute les résultats correspondant aux données affichées et trouvées dans la carte et répondant au critère de recherche,
 * un deuxième bloc intitulé **Localités** regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée.
 
 **Sélection d'une des réponse du moteur de recherche.**
@@ -16,3 +16,9 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 **Paramètres de recherche**
 
 ![Paramètres de recherche](http://kartenn.region-bretagne.fr/img/mv/recherche_parametres.png)
+
+Les paramètres de recherche sont configurables en cliquant sur le bouton situé à gauche de la barre de recherche.
+Les options suivantes sont configurables:
+* Recherche dans l'emprise de la carte, c'est à dire que le cadrage de la carte constitue également un critère de saisie. Ainsi en activant cette option et en zoomant sur la ville de Rennes, une recherche avec le mot zola retournera un seul résultat (le lycée Zola de Lorient ne sera pas proposé par le moteur de recherche),
+* rechercher des localités (adresses),
+* rechercher des données.
