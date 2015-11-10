@@ -15,6 +15,6 @@
  * [Outils de mesure](Outil-de-mesure),
  * ajout de l'[API BAN](https://adresse.data.gouv.fr/api/) comme moteur de géocodage (localisation),
  * possibilité d'afficher [les interrogations de carte](Interrogation-de-carte) dans le panneau de gauche plutôt que dans une popup,
- * interrogation d'un index [Elasticsearch](https://www.elastic.co/products/elasticsearch) permettant une [recherche plein texte](Recherche) sur les couches de données",
- * affichage de la légende et des attributions dans un panneau dédié,
+ * interrogation d'un index [Elasticsearch](https://www.elastic.co/products/elasticsearch) permettant une [recherche plein texte](Recherche) sur les couches de données,
+ * affichage de la [légende](Légende) dans un panneau dédié,
  * export de la carte et de la légende au format image/png.
