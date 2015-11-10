@@ -8,7 +8,7 @@ _Exemple de résultats avec la saisie du mot **horizo**_
 * Un premier bloc intitulé **Entités** chapeaute les résultats correspondant aux données affichées et trouvées dans la carte et répondant au critère de recherche,
 * un deuxième bloc intitulé **Localités** regroupe les résultats correspondant à des adresses en lien avec la recherche effectuée.
 
-**Sélection d'une des réponse du moteur de recherche.**
+**Sélection d'une des réponses du moteur de recherche.**
 
 * Un clic sur une entité permet de centrer la carte sur la donnée et d'afficher la fiche d'information détaillée correspondante,
 * un clic sur une localité permet de zoomer à l'adresse correspondante.
