@@ -13,4 +13,6 @@ Contacts [@Agathe21](https://github.com/Agath21) et [@spelhate](https://github.c
 
 L'objectif est de disposer d'un mode simplifié, pertinent pour des utilisations intégrables dans des iframes de sites édito par exemple.
 
+![Mode simplifié](https://kartenn.region-bretagne.fr/img/mviewer/mviewer-simple.jpg)
+
 
