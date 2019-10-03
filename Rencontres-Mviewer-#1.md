@@ -64,3 +64,4 @@
 * Purger automatiquement des fichiers XML de prévisualisation
 * Permettre au Studio de lire le domaine temporel dans le WMS (capabilities) pour configurer un Mviewer avec de la temporalité
 * Proposer une brique Sentinel - Copernicus
+* Recharger un XML existant sans le dégrader (ex: intégrer dans le studio un Mviewer avancer avec des fonctionnalités non prévues par le studio)
