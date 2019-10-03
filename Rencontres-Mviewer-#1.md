@@ -15,6 +15,8 @@
 * Superposition des fonds de plans (sur la droite)
 * Générateur de custom layer
 * Faure une version allégée type Sviewer sans fichier de config
+* Gestion des styles de couche
+* Filtres attributaires et géographiques
 
 ### Templating
 * Intégration graphique 
@@ -35,3 +37,7 @@
 ### Data
 * Ajouter d'autres types de données autres que WMS
 * Importer un .shp
+* GéoSignets
+* Visualiser un GeoJSON en entrant son emplacement comme paramètre dans l'URL
+* Ajouter n'importe quelle couche de n'importe quel format
+* 
