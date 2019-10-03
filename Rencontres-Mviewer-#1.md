@@ -1,6 +1,7 @@
 ## 💛 Ce que vous avez aimé...
 Parce que la journée Mviewer nous permet également de connaître vos coups de coeur (merci 🙏).
 
+### Le Mviewer
 * L'ergonomie et le design
 * La simplicité d'accès
 * La facilité d'utilisation
@@ -8,7 +9,7 @@ Parce que la journée Mviewer nous permet également de connaître vos coups de 
 * Encapacitation des acteurs (capacité de carte web pour donner envie d'aller plus loin)
 * Données retournées via API (GeoJSON) en plus des catalogues
 
-### Mviewer Studio
+### Le Mviewer Studio
 * La prévisualisation immédiate
 * Ajout des fournisseurs externes et des thèmes existants
 * La récupération du fichier XML pour se l'approprier et le réutiliser
@@ -17,7 +18,7 @@ Parce que la journée Mviewer nous permet également de connaître vos coups de 
 ## 🎁 Ce que vous aimeriez...
 Suite à la première journée Mviewer, nous avons répertorié les retours des participants sur ce qu'ils souhaiteraient pour le Mviewer du futur.
 
-### Fonctionnalités
+### Les fonctionnalités
 * Afficher l'aide une seule fois
 * Surbrillance de l'objet sur lequel tu cliques
 * Recentrer la carte lors du clique (Affichage carte + fiche)
@@ -41,16 +42,16 @@ Suite à la première journée Mviewer, nous avons répertorié les retours des 
 * Module d'impression / export avec les Dataviz (PDF, PNG)
 * Exporter une carte Mviewer vers Mapfishapp (l'inverse est possible)
 
-### Templating
+### Les templates {}
 * Intégration graphique 
 * Générer des templates permettant l'ajout de dataviz
 * Appliquer des graphiques type histogramme
 * 
-### Temporalité
+### La temporalité
 * Compatibilité de la temporalité avec MapServer
 * Pouvoir visualiser des données avec un choix du pas de temps défini par l'utilisateur
 
-### Recherche
+### La recherche
 * Rechercher une parcelle cadastrale
 * Recherche plus performante dans GéoBretagne
 * Ajouter recherche GéoServer CQL 
@@ -64,18 +65,18 @@ Suite à la première journée Mviewer, nous avons répertorié les retours des 
 * Visualiser un GeoJSON en entrant son emplacement comme paramètre dans l'URL
 * Ajouter n'importe quelle couche de n'importe quel format
 
-### Module d'aide
+### Le module d'aide
 * Modèle HTML de l'aide ou de l'interface d'accueil
 * Éditeur de texte simplifié pour le message d'aide
 
-### Documentation
+### La documentation
 * Associer des versions aux différentes phases de développement du Mviewer
 * Notice / documentation / aide / tutos
 * Un Mviewer collaboratif
 * Des tutos pour la Dataviz
 * Des tutos pour les templates
 
-### Mviewer Studio
+### Le Mviewer Studio
 * Générateur de Dataviz
 * Valider une requête CQL avant l'enregistrement
 * Thématiques à importer - préciser quelle zone est couverte par la données (un jour ce sera peut être sur tout le territoire)
