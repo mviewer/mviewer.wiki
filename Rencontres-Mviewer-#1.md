@@ -17,6 +17,9 @@
 * Faure une version allégée type Sviewer sans fichier de config
 * Gestion des styles de couche
 * Filtres attributaires et géographiques
+* Interface de gestion des droits
+* Impression d'atlas avec Dataviz visibles (rapport)
+* Module d'impression / export avec les Dataviz (PDF, PNG)
 
 ### Templating
 * Intégration graphique 
@@ -40,4 +43,24 @@
 * GéoSignets
 * Visualiser un GeoJSON en entrant son emplacement comme paramètre dans l'URL
 * Ajouter n'importe quelle couche de n'importe quel format
-* 
+
+### Module d'aide
+* Modèle HTML de l'aide ou de l'interface d'accueil
+* Éditeur de texte simplifié pour le message d'aide
+
+### Documentation
+* Associer des versions aux différentes phases de développement du Mviewer
+* Notice / documentation / aide / tutos
+* Un Mviewer collaboratif
+* Des tutos pour la Dataviz
+* Des tutos pour les templates
+
+### Mviewer Studio
+* Générateur de Dataviz
+* Valider une requête CQL avant l'enregistrement
+* Thématiques à importer - préciser quelle zone est couverte par la données (un jour ce sera peut être sur tout le territoire)
+* Recherche au sein de l'ajout de couche
+* Gérer les index ELS
+* Purger automatiquement des fichiers XML de prévisualisation
+* Permettre au Studio de lire le domaine temporel dans le WMS (capabilities) pour configurer un Mviewer avec de la temporalité
+* Proposer une brique Sentinel - Copernicus
