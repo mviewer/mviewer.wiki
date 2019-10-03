@@ -13,3 +13,25 @@
 * Dashboard : dataviz pour les données affichées dans l'emprise de la carte courante
 * Proposer du transactionnel de base sur certaines couches (saisie)
 * Superposition des fonds de plans (sur la droite)
+* Générateur de custom layer
+* Faure une version allégée type Sviewer sans fichier de config
+
+### Templating
+* Intégration graphique 
+* Générer des templates permettant l'ajout de dataviz
+* Appliquer des graphiques type histogramme
+* 
+### Temporalité
+* Compatibilité de la temporalité avec MapServer
+* Pouvoir visualiser des données avec un choix du pas de temps défini par l'utilisateur
+
+### Recherche
+* Rechercher une parcelle cadastrale
+* Recherche plus performante dans GéoBretagne
+* Ajouter recherche GéoServer CQL 
+* Autocomplétion dans les filtres (en tapant manuellement)
+* Requête ELS avec le "OR" car pour le moment nous n'avons que le "AND"
+
+### Data
+* Ajouter d'autres types de données autres que WMS
+* Importer un .shp
