@@ -1,3 +1,22 @@
+## 💛 Ce que vous avez aimé...
+Parce que la journée Mviewer nous permet également de connaître vos coups de coeur (merci 🙏).
+
+* L'ergonomie et le design
+* La simplicité d'accès
+* La facilité d'utilisation
+* La performance et la modularité du Mviewer
+* Encapacitation des acteurs (capacité de carte web pour donner envie d'aller plus loin)
+* Données retournées via API (GeoJSON) en plus des catalogues
+
+### Mviewer Studio
+* La prévisualisation immédiate
+* Ajout des fournisseurs externes et des thèmes existants
+* La récupération du fichier XML pour se l'approprier et le réutiliser
+* Le Studio peut être une belle vitrine pour les thématiques existantes (store)
+
+## 🎁 Ce que vous aimeriez...
+Suite à la première journée Mviewer, nous avons répertorié les retours des participants sur ce qu'ils souhaiteraient pour le Mviewer du futur.
+
 ### Fonctionnalités
 * Afficher l'aide une seule fois
 * Surbrillance de l'objet sur lequel tu cliques
@@ -20,6 +39,7 @@
 * Interface de gestion des droits
 * Impression d'atlas avec Dataviz visibles (rapport)
 * Module d'impression / export avec les Dataviz (PDF, PNG)
+* Exporter une carte Mviewer vers Mapfishapp (l'inverse est possible)
 
 ### Templating
 * Intégration graphique 
