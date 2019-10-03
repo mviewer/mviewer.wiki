@@ -1,9 +1,8 @@
 # Bienvenue dans le wiki du mviewer.
 
-Exemple de réalisation basée sur mviewer : [Kartenn territoires](http://kartenn.region-bretagne.fr/territoires/)
+Suite aux premières mviewer day : https://github.com/geobretagne/mviewer/wiki/Rencontres-Mviewer-%231
+
+La dernière version est disponible : https://github.com/geobretagne/mviewer/releases/tag/v3.1
 
 
-***
-
-![](http://kartenn.region-bretagne.fr/img/kartenn-territoire.png)
 
