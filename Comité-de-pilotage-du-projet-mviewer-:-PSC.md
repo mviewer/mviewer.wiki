@@ -3,17 +3,21 @@ Vous trouverez ci-dessous les comptes rendus de ces différents points.
 
 ## Voici la composition du PSC
 
-### Région Bretagne
+**Région Bretagne**
+
 Loïc Ecault
 
 Stéphane Mevel-Viannay
 
 Sébastien Pelhate
 
-### JDEV
+**JDEV**
+
 Agathe Adam
 
 Gaëtan Bruel
 
-### Indépendant
+**Indépendant**
+
 Benjamin Chartier
+
