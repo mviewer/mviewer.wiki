@@ -1,5 +1,6 @@
 ## Quoi de neuf depuis le mois dernier ?
 * webinaire mviewerstudio sur GéoBretagne
+  * Le rendre plus simple pour chargés de missions
 * AAP avec Mégalis sur la data : industrialisation de mviewer / mviewer studio / mreport
 
 ## STUDIO + MVIEWER
