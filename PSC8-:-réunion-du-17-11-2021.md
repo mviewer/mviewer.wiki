@@ -4,6 +4,7 @@ Compte rendu de la réunion du 17/11/2021
 * La doc ne build plus ==> Vérifier la doc Sphinx en local
 * Question sur l'accès au build => Un seul compte existant via une adresse générique géobretagne.
 * Voir si on peut utiliser une action GitHub + Sphinx
+* Build depuis cette page : https://readthedocs.org/projects/mviewerdoc/
 
 ## Backport des issues
 * Pas de backport, on fait une release type vX.y
