@@ -9,6 +9,8 @@ Loïc Ecault
 
 Stéphane Mevel-Viannay
 
+**Megalis Bretagne**
+
 Sébastien Pelhate
 
 **JDEV**
@@ -20,3 +22,7 @@ Gaëtan Bruel
 **Indépendant**
 
 Benjamin Chartier
+
+**Idéo BFC**
+
+Jérôme Boutet
