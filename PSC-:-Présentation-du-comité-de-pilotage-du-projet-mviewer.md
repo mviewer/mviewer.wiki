@@ -19,10 +19,10 @@ Agathe Adam
 
 Gaëtan Bruel
 
-**Indépendant**
-
-Benjamin Chartier
-
 **Idéo BFC**
 
 Jérôme Boutet
+
+**AGARIC - IG**
+
+Cédric Darbon
