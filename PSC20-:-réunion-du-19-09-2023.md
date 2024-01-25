@@ -1,23 +1,23 @@
 Ordre du jour PSC 19/09/2023
     
 # Préparation webinaires
-Point inscriptions + solution webinaire
-actu sur site / twitter / matrix / linkedin
+* Point inscriptions + solution webinaire
+* actu sur site / twitter / matrix / linkedin
 
 ## Mviewerstudio 5/10 14h - 15h
 Public :  pas ou peu de connaissances sur le mviewer studio
 
 Déroulé : 
-    > Présentation du studio [Sébastien] (10min) :
+* Présentation du studio [Sébastien] (10min) :
 Historique
 Besoins initiaux
 A quoi ça sert ?
-    > Contexte et présentation des projets de refonte / évolution  (10min = 5mins chacun) :
+* Contexte et présentation des projets de refonte / évolution  (10min = 5mins chacun) :
 Loïc pour le projet de refonte (Région Bretagne)
 Elodie Tessier pour le projet d'évolution (Mégalis Bretagne)
-    > Présentation des nouveautés [Sébastien] (10min) :
+* Présentation des nouveautés [Sébastien] (10min) :
 Refonte de l'IHM = réorganisation des fonctionnalités dans 4 sections + ajout d'un wizard + actualisation du style et des librairies (Bootstrap 5 et OL7 )
-Evolutions : publication des apps, sauvegarde des apps + versionnement, générateur de templates, ajout des nouvelles fonctionnalités mviewer, ajout des couches vector-TMS + fond de plan
+* Evolutions : publication des apps, sauvegarde des apps + versionnement, générateur de templates, ajout des nouvelles fonctionnalités mviewer, ajout des couches vector-TMS + fond de plan
 
     > Démo [Loïc] (15min)
     
@@ -29,22 +29,24 @@ Evolutions : publication des apps, sauvegarde des apps + versionnement, généra
 
 
 Faire un temps d'échange entre chaque partie - questions à anticiper : installation, ...
+
 -> Voir avec les personnes concernées pour préparer le support / timing / déroulé 
+
 Réunion sur zoom / lien à partager aux participants la veille du webinaire
 
 ## Mviewer 12/10 14h - 15h30
 Animation : Loïc
 
-Les nouveautés de 2023 (15 min)
+### Les nouveautés de 2023 (15 min)
 PSC mviewer : releases depuis novembre 2022
 Vincent Fabry : ajout de couches WMS, webcomponent datahub
 Perspectives / feuille de route
 
-Cas d'utilisation :
-Où vivre (François Lavessière AlterMap)
-Suivi de projets gouvernementaux (Lionel Todome)
-Prototype of the Observatory for Gold and Security (Flavie Blard GEO212)
-ARS Bourgogne-Franche-Comté / IDéo BFC (Jérôme Boutet)
+### Cas d'utilisation :
+* Où vivre (François Lavessière AlterMap)
+* Suivi de projets gouvernementaux (Lionel Todome)
+* Prototype of the Observatory for Gold and Security (Flavie Blard GEO212)
+* ARS Bourgogne-Franche-Comté / IDéo BFC (Jérôme Boutet)
 
 Durée : 10mins de présentation + 5mins questions
 Maître du temps avec timing : Stéphane, Jérôme
