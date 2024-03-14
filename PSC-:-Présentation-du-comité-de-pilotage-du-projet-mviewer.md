@@ -9,7 +9,7 @@ Loïc Ecault
 
 Stéphane Mevel-Viannay
 
-**Megalis Bretagne**
+**Rennes Métropole**
 
 Sébastien Pelhate
 
@@ -19,7 +19,7 @@ Agathe Adam
 
 Gaëtan Bruel
 
-**Idéo BFC**
+**Biotope**
 
 Jérôme Boutet
 
